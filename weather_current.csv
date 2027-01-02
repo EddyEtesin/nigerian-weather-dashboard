@@ -1,12 +1,12 @@
 city,date,time,temperature,humidity,wind_speed,precipitation,condition
-Lagos,2027-01-01,14:44,30.2,72,11.5,0.0,Mainly Clear 🌤️
-Abuja,2027-01-01,14:44,34.4,33,3.6,0.0,Clear Sky ☀️
-Kano,2027-01-01,14:44,31.1,11,8.5,0.0,Mainly Clear 🌤️
-Port Harcourt,2027-01-01,14:44,33.8,47,8.3,0.05,Light Drizzle 🌦️
-Ibadan,2027-01-01,14:44,33.7,47,4.8,0.0,Clear Sky ☀️
-Enugu,2027-01-01,14:44,34.2,37,4.9,0.0,Clear Sky ☀️
-Kaduna,2027-01-01,14:44,32.5,22,4.6,0.0,Clear Sky ☀️
-Benin City,2027-01-01,14:44,35.0,42,1.9,0.0,Clear Sky ☀️
-Jos,2027-01-01,14:44,30.3,13,13.1,0.0,Clear Sky ☀️
-Maiduguri,2027-01-01,14:44,32.0,13,10.1,0.0,Clear Sky ☀️
-Uyo,2027-01-01,14:44,33.6,48,0.6,0.0,Clear Sky ☀️
+Lagos,2027-01-02,13:17,29.9,76,12.4,0.03,Light Drizzle 🌦️
+Abuja,2027-01-02,13:17,35.1,21,7.7,0.0,Mainly Clear 🌤️
+Kano,2027-01-02,13:17,31.0,12,8.7,0.0,Mainly Clear 🌤️
+Port Harcourt,2027-01-02,13:17,34.2,46,3.4,0.0,Overcast ☁️
+Ibadan,2027-01-02,13:17,33.2,48,4.6,0.0,Overcast ☁️
+Enugu,2027-01-02,13:17,35.4,31,8.0,0.0,Overcast ☁️
+Kaduna,2027-01-02,13:17,33.4,16,8.3,0.0,Clear Sky ☀️
+Benin City,2027-01-02,13:17,34.2,51,3.8,0.0,Overcast ☁️
+Jos,2027-01-02,13:17,31.3,13,7.9,0.0,Clear Sky ☀️
+Maiduguri,2027-01-02,13:17,32.3,13,7.9,0.0,Clear Sky ☀️
+Uyo,2027-01-02,13:17,33.9,47,2.3,0.0,Overcast ☁️
